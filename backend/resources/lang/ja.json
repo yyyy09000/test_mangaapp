@@ -1,0 +1,16 @@
+{
+    "Email": "メールアドレス",
+    "Password": "パスワード",
+    "Remember me": "ログイン状態を保持",
+    "Forgot your password?": "パスワードをお忘れですか？",
+    "Log in": "ログイン",
+
+    "Name": "名前",
+    "Confirm Password": "パスワード（確認）",
+    "Already registered?": "登録済みの方はこちら",
+    "Register": "登録",
+
+    "Dashboard": "ダッシュボード",
+    "Profile": "プロフィール",
+    "Log Out": "ログアウト"
+}
